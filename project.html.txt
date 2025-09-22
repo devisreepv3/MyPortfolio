@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project: Online Bookstore</title>
+</head>
+<body>
+  <h1>Project: Online Bookstore</h1>
+
+  <h2>Overview</h2>
+  <p>
+    This project is a simple online bookstore where users can browse books,
+    view details, and place orders. The site is designed using HTML for 
+    structure and demonstrates basic web navigation between pages.
+  </p>
+
+  <h2>Objectives</h2>
+  <ul>
+    <li>Create structured pages for book categories</li>
+    <li>Provide book details with images and descriptions</li>
+    <li>Allow users to add books to a cart (static concept)</li>
+  </ul>
+
+  <h2>Features</h2>
+  <ol>
+    <li>Home page with navigation links</li>
+    <li>Book categories: Fiction, Science, Technology</li>
+    <li>Book details page with author, price, and description</li>
+    <li>Contact page with email link</li>
+  </ol>
+
+  <h2>Project Flow</h2>
+  <table border="1" cellpadding="5">
+    <tr>
+      <th>Step</th>
+      <th>Description</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>User opens Home page</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Chooses a category</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Views book details</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Proceeds to cart (conceptual)</td>
+    </tr>
+  </table>
+
+  <h2>Sample Screenshot</h2>
+  <img src="bookstore-sample.jpg" alt="Screenshot of Online Bookstore" width="400">
+
+  <h2>Navigation</h2>
+  <p>
+    <a href="index.html">← Back to Project List</a>
+  </p>
+</body>
+</html>
